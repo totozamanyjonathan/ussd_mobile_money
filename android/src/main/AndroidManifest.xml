@@ -1,0 +1,4 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  package="com.smile_technologie.ussd_mobile_money">
+  <uses-permission android:name="android.permission.CALL_PHONE" />
+</manifest>
