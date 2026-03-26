@@ -59,14 +59,14 @@ class _MyAppState extends State<MyApp> {
                 ),
                 USSDButtonWidget(
                   onTap: () async {
-                    await _ussdMobileMoneyPlugin.launchUssd("#111*1#");
+                    await _ussdMobileMoneyPlugin.launchUssd("#144#");
                   },
                   title: "Orange Money",
                   color: Colors.orange.shade800,
                 ),
                 USSDButtonWidget(
                   onTap: () async {
-                    await _ussdMobileMoneyPlugin.launchUssd("#111*1#");
+                    await _ussdMobileMoneyPlugin.launchUssd("#114#");
                   },
                   title: "Airtel Money",
                   color: Colors.red,

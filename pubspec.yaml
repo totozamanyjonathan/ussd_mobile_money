@@ -1,7 +1,7 @@
 name: ussd_mobile_money
-description: "A new Flutter plugin project."
+description: "A Flutter package for USSD-based mobile money payments and verification."
 version: 0.0.1
-homepage:
+homepage: https://github.com/totozamanyjonathan
 
 environment:
   sdk: ^3.10.1
